@@ -61,7 +61,7 @@ displayItems:
 | N'importe quel clic sur l'annonce d'un autre joueur | Ouvre la confirmation d'achat (si le joueur a assez d'argent) |
 | N'importe quel clic sur sa propre annonce | Retire l'annonce (via une confirmation avec `remove-listed-item.open-confirm-inventory`) |
 
-Voir [Aperçu des conteneurs](../configuration/config#aperçu-des-conteneurs) pour changer ou désactiver le clic d'aperçu.
+Voir [Aperçu des conteneurs](../configuration/config#aperçu-des-conteneurs) pour changer ou désactiver le clic d'aperçu. Les annonces contenant un conteneur le signalent aux joueurs avec la ligne de lore `%container-preview%` (voir [Indication dans le lore](../configuration/config#indication-dans-le-lore)).
 
 ---
 

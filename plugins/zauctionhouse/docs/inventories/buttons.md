@@ -61,7 +61,7 @@ displayItems:
 | Any click on another player's listing | Opens the purchase confirmation (if the player has enough money) |
 | Any click on your own listing | Removes the listing (through a confirmation with `remove-listed-item.open-confirm-inventory`) |
 
-See [Container Preview](../configuration/config#container-preview) to change or disable the preview click.
+See [Container Preview](../configuration/config#container-preview) to change or disable the preview click. Listings that contain a container tell players about it with the `%container-preview%` lore line (see [Lore hint](../configuration/config#lore-hint)).
 
 ---
 
